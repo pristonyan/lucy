@@ -1,0 +1,993 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Green Arabica Coffees | Non-Roasted Specials | Caparaó Specialty Coffees | Lisbon-Portugal</title>
+  <meta name="description" content="Caparaó Specialty Coffees. Special green, unroasted, 100% Arabica coffees, high quality, 100% artisanal and sustainable production. Serra do Caparaó, Brazil.">
+  <meta name="keywords" content="arábica, café especial, grãos verdes">
+  <style>
+    :root {
+      --color-dark-green: #222A20;
+      --color-olive-dark: #4D554B;
+      --color-olive-mid: #777F75;
+      --color-sage-light: #A2AAA0;
+      --color-sage-pale: #CCD4CA;
+      --color-brown-dark: #262519;
+      --color-gold-dark: #4B4B32;
+      --color-gold-olive: #71704B;
+      --color-bg-light: #F4F6F8;
+      --color-bg-offwhite: #FAFAFA;
+      --color-white: #FFFFFF;
+      --color-black: #000000;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      color: var(--color-dark-green);
+      background-color: var(--color-white);
+    }
+
+    body {
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+      transition: all 0.3s ease;
+    }
+
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background-color: var(--color-white);
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.15);
+      height: 110px;
+      display: flex;
+      align-items: center;
+    }
+
+    .header-content {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 100%;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-weight: 800;
+      font-size: 20px;
+      color: var(--color-dark-green);
+      letter-spacing: 0.05em;
+    }
+
+    .logo-icon {
+      width: 36px;
+      height: 36px;
+      fill: var(--color-gold-olive);
+    }
+
+    .logo span {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.1;
+    }
+
+    .logo small {
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      color: var(--color-gold-olive);
+      text-transform: uppercase;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 28px;
+    }
+
+    nav a {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--color-olive-dark);
+      padding: 8px 0;
+    }
+
+    nav a:hover, nav a.active {
+      color: var(--color-dark-green);
+    }
+
+    .hero {
+      position: relative;
+      min-height: 535px;
+      display: flex;
+      align-items: center;
+      background: linear-gradient(135deg, #262519 0%, #3a3826 50%, #222A20 100%);
+      color: var(--color-white);
+      padding: 80px 0;
+    }
+
+    .hero-content {
+      max-width: 720px;
+    }
+
+    .hero h1 {
+      font-size: 52px;
+      font-weight: 700;
+      line-height: 1.15;
+      margin-bottom: 30px;
+      letter-spacing: 0.01em;
+    }
+
+    .hero p {
+      font-size: 18px;
+      font-weight: 400;
+      line-height: 1.6;
+      margin-bottom: 16px;
+      color: #F0F0F0;
+    }
+
+    .quality-intro {
+      background-color: var(--color-sage-light);
+      padding: 60px 0;
+      color: var(--color-black);
+    }
+
+    .quality-intro h2 {
+      font-size: 58px;
+      font-weight: 800;
+      color: var(--color-gold-dark);
+      margin-bottom: 20px;
+      line-height: 1.1;
+    }
+
+    .quality-intro p {
+      font-size: 16px;
+      margin-bottom: 16px;
+      max-width: 900px;
+    }
+
+    .pillars-section {
+      background-color: var(--color-sage-light);
+      padding-bottom: 70px;
+    }
+
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .pillar-card {
+      background-color: var(--color-bg-light);
+      box-shadow: 0 1px 16px rgba(0, 0, 0, 0.15);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding-bottom: 30px;
+    }
+
+    .pillar-img-box {
+      width: 100%;
+      height: 219px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #4D554B, #222A20);
+    }
+
+    .pillar-img-box svg {
+      width: 80px;
+      height: 80px;
+      fill: var(--color-sage-pale);
+    }
+
+    .pillar-badge {
+      background-color: var(--color-gold-olive);
+      color: var(--color-white);
+      font-size: 13px;
+      font-weight: 700;
+      padding: 8px 20px;
+      border-radius: 5px;
+      margin-top: -17px;
+      margin-bottom: 22px;
+      letter-spacing: 0.05em;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+
+    .pillar-card p {
+      font-size: 15px;
+      line-height: 1.6;
+      color: var(--color-dark-green);
+      padding: 0 22px;
+    }
+
+    .certified-section {
+      background-color: var(--color-bg-offwhite);
+      padding: 60px 0;
+      text-align: center;
+    }
+
+    .certified-section h2 {
+      font-size: 30px;
+      font-weight: 400;
+      letter-spacing: 0.25em;
+      color: var(--color-gold-dark);
+      margin-bottom: 15px;
+    }
+
+    .certified-section p {
+      font-size: 16px;
+      color: var(--color-dark-green);
+      margin-bottom: 35px;
+    }
+
+    .cert-logos {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 50px;
+      flex-wrap: wrap;
+    }
+
+    .cert-badge-box {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      border: 2px solid var(--color-gold-olive);
+      padding: 20px 30px;
+      border-radius: 8px;
+      color: var(--color-dark-green);
+      background: var(--color-white);
+      min-width: 220px;
+    }
+
+    .cert-badge-box svg {
+      width: 40px;
+      height: 40px;
+      fill: var(--color-gold-olive);
+      margin-bottom: 10px;
+    }
+
+    .cert-badge-box strong {
+      font-size: 14px;
+      letter-spacing: 0.1em;
+    }
+
+    .producer-section {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      min-height: 560px;
+      background-color: var(--color-brown-dark);
+    }
+
+    .producer-left {
+      background-color: rgba(38, 37, 25, 0.95);
+      color: var(--color-sage-pale);
+      padding: 70px 60px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .producer-left h2 {
+      font-size: 56px;
+      font-weight: 800;
+      color: var(--color-sage-pale);
+      line-height: 1;
+      margin-bottom: 25px;
+    }
+
+    .producer-left p {
+      font-size: 16px;
+      line-height: 1.8;
+      margin-bottom: 35px;
+    }
+
+    .btn-primary {
+      display: inline-block;
+      background-color: var(--color-gold-olive);
+      color: var(--color-white);
+      font-weight: 700;
+      font-size: 15px;
+      padding: 14px 40px;
+      text-align: center;
+      width: fit-content;
+      min-width: 240px;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--color-dark-green);
+    }
+
+    .producer-right {
+      background: linear-gradient(135deg, #4B4B32, #262519);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 40px;
+    }
+
+    .producer-right svg {
+      width: 180px;
+      height: 180px;
+      fill: rgba(204, 212, 202, 0.25);
+    }
+
+    .coffees-section {
+      background-color: var(--color-olive-dark);
+      color: var(--color-white);
+      padding: 70px 0;
+    }
+
+    .coffees-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 0.7fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .coffees-text h2 {
+      font-size: 56px;
+      font-weight: 800;
+      color: var(--color-sage-light);
+      line-height: 1.1;
+      margin-bottom: 25px;
+    }
+
+    .coffees-text p {
+      font-size: 16px;
+      line-height: 1.8;
+      margin-bottom: 20px;
+    }
+
+    .coffees-text .btn-primary {
+      margin-top: 15px;
+    }
+
+    .coffees-images {
+      display: flex;
+      gap: 15px;
+      justify-content: center;
+    }
+
+    .coffee-bag-card {
+      width: 150px;
+      height: 230px;
+      border-radius: 6px;
+      background: linear-gradient(180deg, #71704B 0%, #4B4B32 100%);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 15px;
+      text-align: center;
+      border: 1px solid rgba(255,255,255,0.2);
+    }
+
+    .coffee-bag-card:nth-child(2) {
+      transform: translateY(-20px);
+      background: linear-gradient(180deg, #222A20 0%, #3a4637 100%);
+    }
+
+    .coffee-bag-card svg {
+      width: 48px;
+      height: 48px;
+      fill: var(--color-white);
+      margin-bottom: 12px;
+    }
+
+    .coffee-bag-card span {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .about-section {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      min-height: 480px;
+      background: linear-gradient(135deg, #777F75 0%, #4D554B 100%);
+    }
+
+    .about-left {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .about-left svg {
+      width: 160px;
+      height: 160px;
+      fill: rgba(255, 255, 255, 0.2);
+    }
+
+    .about-right {
+      background-color: rgba(255, 255, 255, 0.94);
+      padding: 80px 60px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .about-right h2 {
+      font-size: 56px;
+      font-weight: 800;
+      color: var(--color-olive-dark);
+      line-height: 1;
+      margin-bottom: 25px;
+    }
+
+    .about-right p {
+      font-size: 16px;
+      line-height: 1.8;
+      color: var(--color-black);
+      max-width: 420px;
+    }
+
+    .contact-section {
+      background-color: var(--color-bg-light);
+      padding: 70px 0;
+    }
+
+    .contact-header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .contact-header h2 {
+      font-size: 56px;
+      font-weight: 700;
+      color: var(--color-olive-dark);
+      line-height: 1.1;
+    }
+
+    .contact-header p {
+      font-size: 16px;
+      color: var(--color-gold-dark);
+      margin-top: 8px;
+    }
+
+    .contact-form {
+      max-width: 900px;
+      margin: 0 auto 60px auto;
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      margin-bottom: 18px;
+    }
+
+    .contact-form input,
+    .contact-form textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid rgba(34, 42, 32, 0.5);
+      background: transparent;
+      font-family: inherit;
+      font-size: 14px;
+      color: var(--color-gold-dark);
+      outline: none;
+    }
+
+    .contact-form .full-width {
+      margin-bottom: 18px;
+    }
+
+    .contact-form textarea {
+      height: 150px;
+      resize: vertical;
+    }
+
+    .contact-form button {
+      background-color: var(--color-gold-olive);
+      color: var(--color-white);
+      border: none;
+      font-weight: 700;
+      font-size: 15px;
+      padding: 14px 60px;
+      cursor: pointer;
+    }
+
+    .contact-form button:hover {
+      background-color: var(--color-dark-green);
+    }
+
+    .form-feedback {
+      display: none;
+      color: #2b7bba;
+      font-size: 14px;
+      margin-top: 12px;
+      font-weight: 600;
+    }
+
+    .direct-contact-title {
+      text-align: center;
+      font-size: 16px;
+      color: var(--color-gold-dark);
+      margin-bottom: 35px;
+    }
+
+    .locations-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      max-width: 750px;
+      margin: 0 auto;
+    }
+
+    .location-card {
+      display: flex;
+      align-items: flex-start;
+      gap: 15px;
+      font-size: 14px;
+      color: var(--color-dark-green);
+    }
+
+    .flag-badge {
+      width: 54px;
+      height: 34px;
+      background-color: var(--color-dark-green);
+      color: var(--color-white);
+      font-weight: 800;
+      font-size: 13px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 3px;
+      flex-shrink: 0;
+    }
+
+    .location-card strong {
+      display: block;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .news-section {
+      padding: 70px 0;
+      background-color: var(--color-white);
+    }
+
+    .news-section h2 {
+      text-align: center;
+      font-size: 52px;
+      font-weight: 700;
+      color: var(--color-black);
+      margin-bottom: 40px;
+    }
+
+    .news-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 15px;
+    }
+
+    .news-card {
+      position: relative;
+      height: 220px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 25px;
+      text-align: center;
+      background: linear-gradient(135deg, #222A20 0%, #4D554B 100%);
+      color: var(--color-white);
+      transition: transform 0.3s ease;
+    }
+
+    .news-card:hover {
+      transform: translateY(-4px);
+    }
+
+    .news-card h3 {
+      font-size: 21px;
+      font-weight: 400;
+      line-height: 1.35;
+    }
+
+    footer {
+      background-color: var(--color-olive-dark);
+      color: var(--color-white);
+      padding: 50px 0 30px 0;
+    }
+
+    .footer-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 30px;
+      margin-bottom: 40px;
+    }
+
+    .footer-logo {
+      color: var(--color-white);
+    }
+
+    .footer-logo small {
+      color: var(--color-sage-pale);
+    }
+
+    .newsletter-box {
+      max-width: 550px;
+      width: 100%;
+    }
+
+    .newsletter-box h3 {
+      font-size: 19px;
+      font-weight: 700;
+      margin-bottom: 12px;
+    }
+
+    .newsletter-form {
+      display: flex;
+      gap: 10px;
+    }
+
+    .newsletter-form input {
+      flex: 1;
+      height: 48px;
+      padding: 0 18px;
+      border-radius: 5px;
+      border: none;
+      background-color: #F6EBE4;
+      font-size: 15px;
+      color: var(--color-black);
+      outline: none;
+    }
+
+    .newsletter-form button {
+      height: 48px;
+      padding: 0 35px;
+      border-radius: 5px;
+      border: none;
+      background-color: var(--color-black);
+      color: var(--color-white);
+      font-weight: 700;
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    .newsletter-form button:hover {
+      background-color: var(--color-gold-olive);
+    }
+
+    .footer-bottom {
+      text-align: center;
+      border-top: 1px solid rgba(255, 255, 255, 0.15);
+      padding-top: 25px;
+    }
+
+    .social-links {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin-bottom: 15px;
+    }
+
+    .social-links a {
+      padding: 6px 14px;
+      border-radius: 20px;
+      background-color: rgba(255, 255, 255, 0.15);
+      color: var(--color-white);
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .social-links a:hover {
+      background-color: var(--color-gold-olive);
+    }
+
+    .copyright {
+      font-size: 13px;
+      color: var(--color-white);
+    }
+
+    .copyright a {
+      color: #CCCCCC;
+      font-weight: 700;
+    }
+
+    @media (max-width: 850px) {
+      header {
+        height: auto;
+        padding: 15px 0;
+      }
+      .header-content {
+        flex-direction: column;
+        gap: 15px;
+      }
+      nav ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+      }
+      .hero h1 {
+        font-size: 38px;
+      }
+      .pillars-grid,
+      .news-grid {
+        grid-template-columns: 1fr;
+      }
+      .producer-section,
+      .about-section,
+      .coffees-grid,
+      .locations-grid,
+      .form-row {
+        grid-template-columns: 1fr;
+      }
+      .producer-right, .about-left {
+        display: none;
+      }
+      .newsletter-form {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container header-content">
+      <a href="https://www.caparao.pt" class="logo">
+        <svg class="logo-icon" viewBox="0 0 24 24"><path d="M12 2C7.58 2 4 6.48 4 12s3.58 10 8 10 8-4.48 8-10S16.42 2 12 2zm1.1 17.85c-.62-.9-1.1-2.66-1.1-7.85 0-5.19.48-6.95 1.1-7.85 2.86.6 4.9 3.88 4.9 7.85s-2.04 7.25-4.9 7.85z"/></svg>
+        <span>
+          CAPARAÓ
+          <small>Specialty Coffees</small>
+        </span>
+      </a>
+      <nav>
+        <ul>
+          <li><a href="https://www.caparao.pt" class="active">Home</a></li>
+          <li><a href="#qualidade">Quality</a></li>
+          <li><a href="https://www.caparao.pt/coffees">Green Coffee/Farmer</a></li>
+          <li><a href="https://www.caparao.pt/news">News</a></li>
+          <li><a href="#sobre">About us</a></li>
+          <li><a href="#contato">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <h1>Caparaó Specialty Coffees</h1>
+        <p>In addition to the concern of working with 100% Arabica coffees, of the Caparaó and Matas de Minas Regions, in Minas Gerais, Brazil, we seek to have relationships with producers, monitoring processes, concerns and needs.</p>
+        <p>We don’t just deliver coffee as a consumer good, but we take families with us, who together participate of the entire production process.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="qualidade" class="quality-intro">
+    <div class="container">
+      <h2>QUALITY</h2>
+      <p>Considered one of the best regions in Brazil for the production of specialty coffees, Serra do Caparaó, with its height of more than 2,800 meters, has one of the main factors that enhance the quality of coffees in its altitude.</p>
+      <p>Furthermore, the combination of its incredible mountainous structure, which creates microclimates throughout the region, with the variety of 100% Arabica coffees, provides an enormous diversity of flavors and aromas, allowing the beans to have such distinct sensorial notes, but at the same time, with a DNA from the region in sweetness, body and acidity.</p>
+    </div>
+  </section>
+
+  <section class="pillars-section">
+    <div class="container">
+      <div class="pillars-grid">
+        <div class="pillar-card">
+          <div class="pillar-img-box">
+            <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+          </div>
+          <div class="pillar-badge">HIGH QUALITY</div>
+          <p>A family linked to the countryside, in one of the best areas for growing special coffees in Brazil, cultivating in favorable soil and climate, with manual, artisanal and selective harvesting. The sum of these factors has produced high quality coffees, the best coffees in Brazil, for 5 years in a row, from 2014 to 2018, the winners of "Coffee Of The Year", at the International Coffee Week, the biggest coffee fair in Brazil.</p>
+        </div>
+
+        <div class="pillar-card">
+          <div class="pillar-img-box">
+            <svg viewBox="0 0 24 24"><path d="M17 8C8 10 5.9 16.17 3.82 21.34l1.89.66.95-2.3c.48.17.98.3 1.34.3C19 20 22 3 22 3c-1 2-8 2.25-13 3.25S2 11.5 2 13.5s1.75 3.75 1.75 3.75C7 8 17 8 17 8Z"/></svg>
+          </div>
+          <div class="pillar-badge">SUSTAINABILITY</div>
+          <p>We ensure the commitment to correct work practices and their responsibilities towards workers, the well-being of families and workers involved in managing the crops until the finalization of the product that reaches you.<br>The "CERTIFICA MINAS" certificate, UTZ, which we obtained at Sítio Bela Vista, proves our concern and dedication to the environment and also to sustainability.</p>
+        </div>
+
+        <div class="pillar-card">
+          <div class="pillar-img-box">
+            <svg viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 0 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>
+          </div>
+          <div class="pillar-badge">TRACEABILITY</div>
+          <p>In addition to delivering high-quality specialty coffees, we are confident in stating that we offer a product with transparency over the entire production process. Our origin in green beans is confirmed through the origin identification seals issued by the “CONSELHO DA REGION DAS MATAS DE MINAS”, a non-profit organization formed for the development of coffee growers in the region.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="certified-section">
+    <div class="container">
+      <h2>CERTIFIED QUALITY</h2>
+      <p>We are proud to have highly certified and award-winning specialty coffees.</p>
+      <div class="cert-logos">
+        <div class="cert-badge-box">
+          <svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg>
+          <strong>BSCA CERTIFIED</strong>
+          <small>Brazil Specialty Coffee Association</small>
+        </div>
+        <div class="cert-badge-box">
+          <svg viewBox="0 0 24 24"><path d="M17 8C8 10 5.9 16.17 3.82 21.34l1.89.66.95-2.3c.48.17.98.3 1.34.3C19 20 22 3 22 3c-1 2-8 2.25-13 3.25S2 11.5 2 13.5s1.75 3.75 1.75 3.75C7 8 17 8 17 8Z"/></svg>
+          <strong>EU ORGANIC</strong>
+          <small>100% Sustainable Agriculture</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="produtor" class="producer-section">
+    <div class="producer-left">
+      <h2>PRODUCER</h2>
+      <p>With knowledge and experience that only native producers can have, our special coffees take extra care and undergo rigorous selection, starting with planting and monitoring throughout the cultivation process for subsequent harvesting and separation of the beans.<br><br>Our production is based on completely artisanal work and mediated by local families in the Caparaó region who, through years of perfecting their technique, are now able to provide one of the richest and most delicious beans in Brazil for specialty coffees.</p>
+      <a href="https://www.caparao.pt/coffees" class="btn-primary">PRODUCERS</a>
+    </div>
+    <div class="producer-right">
+      <svg viewBox="0 0 24 24"><path d="M12 2C7.58 2 4 6.48 4 12s3.58 10 8 10 8-4.48 8-10S16.42 2 12 2zm1.1 17.85c-.62-.9-1.1-2.66-1.1-7.85 0-5.19.48-6.95 1.1-7.85 2.86.6 4.9 3.88 4.9 7.85s-2.04 7.25-4.9 7.85z"/></svg>
+    </div>
+  </section>
+
+  <section id="cafes" class="coffees-section">
+    <div class="container coffees-grid">
+      <div class="coffees-text">
+        <h2>OUR COFFEES</h2>
+        <p>Years of dedication and cultivation improvement have allowed the development of the special coffees in our selection.</p>
+        <p>With certifications and awards and, above all, recognition from those who visit us, professionals from all over the world, people accustomed to tasting the best coffees in the world and who have been surprised by so many flavors, aromas, and the receptivity and welcome of our families.</p>
+        <p>We want to guarantee the quality of these coffees, and be able to deliver our special Caparaó coffees to everyone who can taste and appreciate everything we do.</p>
+        <a href="https://www.caparao.pt/coffees" class="btn-primary">HARVEST 2023/2024</a>
+      </div>
+      <div class="coffees-images">
+        <div class="coffee-bag-card">
+          <svg viewBox="0 0 24 24"><path d="M18 6h-2c0-2.21-1.79-4-4-4S8 3.79 8 6H6c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-6-2c1.1 0 2 .9 2 2h-4c0-1.1.9-2 2-2z"/></svg>
+          <span>Green Arabica<br>30 KG</span>
+        </div>
+        <div class="coffee-bag-card">
+          <svg viewBox="0 0 24 24"><path d="M18 6h-2c0-2.21-1.79-4-4-4S8 3.79 8 6H6c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-6-2c1.1 0 2 .9 2 2h-4c0-1.1.9-2 2-2z"/></svg>
+          <span>Microlots<br>Caparaó</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="sobre" class="about-section">
+    <div class="about-left">
+      <svg viewBox="0 0 24 24"><path d="M12 2L2 22h20L12 2zm0 4.8L18.4 19H5.6L12 6.8z"/></svg>
+    </div>
+    <div class="about-right">
+      <h2>ABOUT US</h2>
+      <p>Our commitment is to deliver the best selection of specialty coffees that Serra do Caparaó can offer in a sustainable, transparent way, with certification and traceability from the largest regulatory bodies and enabling our consumers to have the best experience and enjoy the best quality specialty coffee.</p>
+    </div>
+  </section>
+
+  <section id="contato" class="contact-section">
+    <div class="container">
+      <div class="contact-header">
+        <h2>CONTACT</h2>
+        <p>Leave your message here.</p>
+      </div>
+
+      <form class="contact-form" onsubmit="event.preventDefault(); document.getElementById('contactFeedback').style.display='block'; this.reset();">
+        <div class="form-row">
+          <input type="text" placeholder="Name *" required maxlength="100">
+          <input type="email" placeholder="E-mail *" required maxlength="250">
+        </div>
+        <div class="full-width">
+          <input type="text" placeholder="Subject*" required>
+        </div>
+        <div class="full-width">
+          <textarea placeholder="Message*" required></textarea>
+        </div>
+        <button type="submit">SEND</button>
+        <div id="contactFeedback" class="form-feedback">Thanks! Message sent.</div>
+      </form>
+
+      <p class="direct-contact-title">Or contact us directly!</p>
+
+      <div class="locations-grid">
+        <div class="location-card">
+          <div class="flag-badge">PT</div>
+          <div>
+            <strong>LISBOA · PORTUGAL</strong>
+            EVALDO COUTINHO<br>
+            Mobile (+351) 939 906 391<br>
+            Telephone (+351) 218 093 296<br><br>
+            Azinhaga da Urraca, Armazém A<br>
+            CP 2815-759<br>
+            Sobreda
+          </div>
+        </div>
+
+        <div class="location-card">
+          <div class="flag-badge">UK</div>
+          <div>
+            <strong>EDINBURGO · UNITED KINGDOM</strong>
+            SANDRO PORTES<br><br>
+            Mobile (+44) 7950 300005
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="news-section">
+    <div class="container">
+      <h2>Caparaó News</h2>
+      <div class="news-grid">
+        <a href="https://www.caparao.pt/post/world-of-coffee-copenhagen-2024" class="news-card">
+          <h3>World Of Coffee Copenhagen 2024</h3>
+        </a>
+
+        <a href="https://www.caparao.pt/post/serra-do-caparaó-cafés-que-contam-história" class="news-card">
+          <h3>Serra do Caparaó: cafés que contam história</h3>
+        </a>
+
+        <a href="https://www.caparao.pt/post/cafés-do-brasil-2022" class="news-card">
+          <h3>Cafés do Brasil 2022</h3>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <a href="https://www.caparao.pt" class="logo footer-logo">
+          <svg class="logo-icon" viewBox="0 0 24 24"><path d="M12 2C7.58 2 4 6.48 4 12s3.58 10 8 10 8-4.48 8-10S16.42 2 12 2zm1.1 17.85c-.62-.9-1.1-2.66-1.1-7.85 0-5.19.48-6.95 1.1-7.85 2.86.6 4.9 3.88 4.9 7.85s-2.04 7.25-4.9 7.85z"/></svg>
+          <span>
+            CAPARAÓ
+            <small>Specialty Coffees</small>
+          </span>
+        </a>
+
+        <div class="newsletter-box">
+          <h3>Sign up for our newsletter</h3>
+          <form class="newsletter-form" onsubmit="event.preventDefault(); document.getElementById('newsFeedback').style.display='block'; this.reset();">
+            <input type="email" placeholder="Enter your best email here" required maxlength="250">
+            <button type="submit">Enviar</button>
+          </form>
+          <div id="newsFeedback" class="form-feedback" style="color: #fff;">Thanks! We will send news to your email.</div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="social-links">
+          <a href="https://www.facebook.com/caparao.pt/" target="_blank" rel="noopener">Facebook</a>
+          <a href="https://www.instagram.com/caparao.pt" target="_blank" rel="noopener">Instagram</a>
+        </div>
+        <p class="copyright">
+          &copy; 2023 Caparaó Specialty Coffees &bull; by <a href="http://www.mak3.com.br" target="_blank" rel="noreferrer noopener">MAK3</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
